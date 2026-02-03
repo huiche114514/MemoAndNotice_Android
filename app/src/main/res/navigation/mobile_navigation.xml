@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_HomeView">
+
+    <fragment
+        android:id="@+id/navigation_HomeView"
+        android:name="com.yukiho.cn.ui.home.HomeViewFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_homeview" />
+
+    <fragment
+        android:id="@+id/navigation_InfoView"
+        android:name="com.yukiho.cn.ui.info.InfoViewFragment"
+        android:label="@string/title_Info"
+        tools:layout="@layout/fragment_info" />
+
+    <fragment
+        android:id="@+id/navigation_SettingsView"
+        android:name="com.yukiho.cn.ui.settings.SettingsViewFragment"
+        android:label="@string/title_Settings"
+        tools:layout="@layout/fragment_settingsview" />
+</navigation>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MemoAndNotice_Android</string>
+    <string name="title_home">Home</string>
+    <string name="title_Info">Info</string>
+    <string name="title_Settings">Settings</string>
+
+    <string name="java_no_content">No input content</string>
+    <string name="java_default_channel">Default Notifications</string>
+
+    <string name="title_text">Title</string>
+    <string name="content_text">Content</string>
+    <string name="send_text">Send</string>
+    <string name="hide_text">hide</string>
+
+    <string name="keep_app">Background Keep-Alive</string>
+    <string name="keep_app_hint">Keep app alive in background.</string>
+
+    <string name="timepicker_text">Set Notification Time</string>
+</resources>
